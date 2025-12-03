@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Deportes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Deportes</h1>
+        <nav>
+            <ul>
+                <li><a href="#futbol">Fútbol</a></li>
+                <li><a href="#baloncesto">Baloncesto</a></li>
+                <li><a href="#tenis">Tenis</a></li>
+                <li><a href="#natacion">Natación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="futbol">
+            <h2>Fútbol</h2>
+            <p>El fútbol es un deporte de equipo jugado entre dos conjuntos de once jugadores cada uno.</p>
+            <img src="futbol.jpg" alt="Fútbol" class="deporte-imagen">
+        </section>
+
+        <section id="baloncesto">
+            <h2>Baloncesto</h2>
+            <p>El baloncesto es un deporte de equipo jugado entre dos conjuntos de cinco jugadores cada uno.</p>
+            <img src="baloncesto.jpg" alt="Baloncesto" class="deporte-imagen">
+        </section>
+
+        <section id="tenis">
+            <h2>Tenis</h2>
+            <p>El tenis es un deporte de raqueta jugado entre dos jugadores individuales o dos equipos de dos jugadores cada uno.</p>
+            <img src="tenis.jpg" alt="Tenis" class="deporte-imagen">
+        </section>
+
+        <section id="natacion">
+            <h2>Natación</h2>
+            <p>La natación es un deporte individual o de equipo que consiste en el desplazamiento de una persona en el agua, sin que toque el suelo.</p>
+            <img src="natacion.jpg" alt="Natación" class="deporte-imagen">
+        </section>
+    </main>
+
+    
+    
+</body>
+</html>
